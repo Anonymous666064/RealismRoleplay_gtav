@@ -5,3 +5,5 @@
 *.py text eol=lf
 *.html text eol=lf
 *.js text eol=lf
+mirror/mirror/playgta5.com/b/8b0b5899ed/game.wasm filter=lfs diff=lfs merge=lfs -text
+mirror/mirror/playgta5.com/data/common/data/levels/gta5/paths.xml filter=lfs diff=lfs merge=lfs -text
