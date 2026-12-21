@@ -1,0 +1,2345 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<handholds>
+	<group name="Default"/>
+	<group name="V_Office_elevator">
+		<handhold>
+			<point>
+				<pos x="134.408051" y="-733.817200" z="235.847015"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="135.438248" y="-734.192139" z="235.852295"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="135.445084" y="-734.194641" z="236.851685"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="135.423584" y="-734.186829" z="237.894287"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="135.393585" y="-734.175903" z="238.918320"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="135.377594" y="-734.170044" z="239.932220"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="135.375763" y="-734.169434" z="241.011322"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="135.441879" y="-734.193481" z="242.045395"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="135.317673" y="-734.148254" z="243.052536"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="135.306122" y="-734.144043" z="244.072189"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="136.258911" y="-734.490845" z="245.113556"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="136.236115" y="-734.482544" z="244.090912"/>
+				<normal x="-0.342021" y="-0.939692" z="0.000000"/>
+			</point>
+		</handhold>
+	</group>
+	<group name="climbing_mission_test">
+		<handhold>
+			<point>
+				<pos x="298.966797" y="-601.044434" z="45.694214"/>
+				<normal x="-0.342078" y="-0.939672" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.402130" y="-601.202942" z="46.214817"/>
+				<normal x="-0.342078" y="-0.939672" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.944275" y="-601.036255" z="46.672863"/>
+				<normal x="-0.342078" y="-0.939672" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.383087" y="-601.195984" z="47.194012"/>
+				<normal x="-0.342078" y="-0.939672" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.388031" y="-601.197754" z="45.200043"/>
+				<normal x="-0.342078" y="-0.939672" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.954163" y="-601.039856" z="47.642597"/>
+				<normal x="-0.342078" y="-0.939672" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.378143" y="-601.194214" z="48.196613"/>
+				<normal x="-0.342078" y="-0.939672" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.363342" y="-601.188660" z="49.217842"/>
+				<normal x="-0.342122" y="-0.939655" z="-0.000304"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.918640" y="-601.026917" z="48.705345"/>
+				<normal x="-0.342078" y="-0.939672" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.915741" y="-601.025879" z="49.707706"/>
+				<normal x="-0.342122" y="-0.939655" z="-0.000304"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.918945" y="-601.027527" z="50.700851"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.376007" y="-601.193604" z="50.227596"/>
+				<normal x="-0.341948" y="-0.939719" z="-0.000639"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.953339" y="-601.040039" z="51.705494"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.378479" y="-601.194763" z="51.206287"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.987549" y="-600.688538" z="51.679554"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.481049" y="-600.868164" z="51.207119"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.477997" y="-600.866760" z="50.188511"/>
+				<normal x="-0.341948" y="-0.939719" z="-0.000639"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.533020" y="-600.523071" z="51.194424"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.531799" y="-600.522644" z="52.182148"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.044281" y="-600.345215" z="51.707874"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="296.570496" y="-600.172729" z="51.195324"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="296.537872" y="-600.160889" z="52.173161"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.021759" y="-600.336975" z="52.645393"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="296.064209" y="-599.988464" z="51.668285"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.906219" y="-601.022400" z="44.716454"/>
+				<normal x="-0.342078" y="-0.939672" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.006653" y="-600.695496" z="52.686043"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.453186" y="-600.857971" z="52.175255"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.431488" y="-600.850098" z="53.196709"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.454498" y="-600.858459" z="54.168530"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.433105" y="-600.850464" z="55.161858"/>
+				<normal x="-0.342014" y="-0.939695" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.438995" y="-600.852600" z="56.176212"/>
+				<normal x="-0.342014" y="-0.939695" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.939209" y="-601.034851" z="56.598476"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.430847" y="-601.213623" z="56.108932"/>
+				<normal x="-0.342014" y="-0.939695" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.394531" y="-601.200378" z="55.138603"/>
+				<normal x="-0.342014" y="-0.939695" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.922058" y="-601.028442" z="55.659424"/>
+				<normal x="-0.342014" y="-0.939695" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.930115" y="-601.031372" z="54.708305"/>
+				<normal x="-0.342014" y="-0.939695" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.916840" y="-601.026733" z="53.683319"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.905365" y="-601.022583" z="52.680412"/>
+				<normal x="-0.342018" y="-0.939693" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.840759" y="-586.517334" z="52.184952"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.503510" y="-587.443787" z="52.219181"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.504852" y="-587.440002" z="53.215511"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.486237" y="-587.491211" z="54.203251"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.341797" y="-587.888062" z="53.679642"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.335114" y="-587.906494" z="54.714539"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="296.997986" y="-588.832825" z="53.647556"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.156860" y="-588.396301" z="54.179028"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.512939" y="-587.417786" z="55.208126"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.695709" y="-586.915771" z="55.715034"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.348907" y="-587.868591" z="55.745373"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.016052" y="-586.035767" z="55.795753"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.844635" y="-586.506653" z="56.289745"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="277.054962" y="-993.040405" z="53.736687"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.012726" y="-588.792358" z="55.818508"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="296.683777" y="-589.696289" z="55.831867"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="296.508667" y="-590.177429" z="56.296162"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="296.853088" y="-589.231018" z="56.286816"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.004028" y="-588.816284" z="54.735931"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.171631" y="-588.355652" z="55.277607"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="296.850830" y="-589.237244" z="55.288174"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.158173" y="-588.392700" z="52.193455"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.336700" y="-587.902100" z="52.710365"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.686066" y="-586.942200" z="52.723103"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.153687" y="-588.404968" z="53.165878"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.523315" y="-587.389282" z="56.255939"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="297.174988" y="-588.346497" z="56.258213"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="296.510681" y="-590.171936" z="55.346806"/>
+				<normal x="-0.939710" y="0.341972" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.763733" y="-575.740784" z="52.177376"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.755768" y="-575.762695" z="53.176235"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.763947" y="-575.740234" z="54.152119"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.764008" y="-575.740051" z="55.107216"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.740509" y="-575.804565" z="56.156635"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.570374" y="-568.441650" z="56.714737"/>
+				<normal x="-0.422863" y="0.906194" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.413940" y="-576.701721" z="56.104237"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.591309" y="-576.214478" z="55.599808"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.581451" y="-576.241516" z="54.659298"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.588135" y="-576.223145" z="53.705154"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.592957" y="-576.209900" z="52.666737"/>
+				<normal x="-0.939674" y="0.342070" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.744537" y="-575.268494" z="56.558441"/>
+				<normal x="-0.906300" y="-0.422633" z="-0.000734"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.734100" y="-575.243591" z="55.584179"/>
+				<normal x="-0.906470" y="-0.422269" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.739655" y="-575.255493" z="54.553539"/>
+				<normal x="-0.906470" y="-0.422269" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="301.732208" y="-575.239502" z="53.529625"/>
+				<normal x="-0.906470" y="-0.422269" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.841766" y="-569.042603" z="56.092407"/>
+				<normal x="-0.906367" y="-0.422491" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.630585" y="-568.589539" z="56.582191"/>
+				<normal x="-0.906367" y="-0.422491" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.428070" y="-568.041443" z="56.573254"/>
+				<normal x="-0.422547" y="0.906341" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.974396" y="-568.253113" z="56.047203"/>
+				<normal x="-0.422863" y="0.906194" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="298.986847" y="-568.247314" z="57.035500"/>
+				<normal x="-0.422863" y="0.906194" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.051453" y="-569.492310" z="56.554657"/>
+				<normal x="-0.906301" y="-0.422633" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.463501" y="-570.375977" z="56.535667"/>
+				<normal x="-0.906301" y="-0.422633" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="299.879578" y="-571.268188" z="56.491951"/>
+				<normal x="-0.906301" y="-0.422633" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="274.686127" y="-992.256531" z="54.223202"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.422913" y="-998.218628" z="60.310188"/>
+				<normal x="0.314087" y="0.949394" z="0.000128"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="266.660645" y="-989.600830" z="53.743660"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="271.354950" y="-991.154114" z="53.768478"/>
+				<normal x="0.314145" y="0.949375" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.891052" y="-991.000610" z="54.219505"/>
+				<normal x="0.314145" y="0.949375" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.482269" y="-998.238220" z="61.337357"/>
+				<normal x="0.314087" y="0.949394" z="-0.000068"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.435944" y="-998.222839" z="59.292942"/>
+				<normal x="0.314079" y="0.949397" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="278.600739" y="-993.551941" z="53.187431"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="262.858398" y="-988.342590" z="53.203568"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="271.891113" y="-991.331665" z="54.202560"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="267.097290" y="-989.745239" z="54.222359"/>
+				<normal x="0.314145" y="0.949375" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.386017" y="-998.206299" z="57.328346"/>
+				<normal x="0.314079" y="0.949397" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="278.949036" y="-993.667175" z="54.743908"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="263.136169" y="-988.434509" z="54.774940"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.398102" y="-998.210327" z="58.281139"/>
+				<normal x="0.314079" y="0.949397" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="277.524506" y="-993.195801" z="54.241169"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="276.577148" y="-992.882324" z="54.278790"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.362396" y="-998.198486" z="62.257896"/>
+				<normal x="0.314087" y="0.949394" z="-0.000068"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="295.362610" y="-985.878662" z="50.777939"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="304.355042" y="-985.878662" z="50.850197"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-998.921570" z="30.034151"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-998.920532" z="31.011663"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-998.949829" z="32.004467"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-998.979126" z="32.983612"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-999.008484" z="34.007771"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-999.012146" z="34.960922"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-999.013794" z="35.897480"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-999.055542" z="36.895351"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.050995" y="-983.136963" z="41.466377"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-999.045349" z="38.735634"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-999.038208" z="37.805664"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.031738" y="-983.136963" z="42.415810"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.056915" y="-983.136963" z="43.393536"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.059570" y="-983.136963" z="44.356342"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.073700" y="-983.136963" z="45.360123"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.065857" y="-983.136963" z="46.369701"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.067657" y="-983.136963" z="47.371334"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.054443" y="-983.136963" z="48.357056"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.053162" y="-983.136963" z="49.336678"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.052521" y="-983.136963" z="50.383694"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.891296" y="-983.467163" z="44.355637"/>
+				<normal x="-0.706473" y="-0.707740" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.870880" y="-983.446777" z="45.404423"/>
+				<normal x="-0.706473" y="-0.707740" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.964722" y="-983.136963" z="50.863323"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="292.539642" y="-983.136963" z="50.809265"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.515686" y="-983.136963" z="49.847809"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.517456" y="-983.136963" z="48.853214"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.532410" y="-983.136963" z="47.898304"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.544220" y="-983.136963" z="46.900974"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.504242" y="-983.136963" z="45.872677"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.548126" y="-983.136963" z="44.870304"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.514526" y="-983.136963" z="43.837662"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.511993" y="-983.136963" z="42.910118"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.541260" y="-983.136963" z="41.955784"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.882111" y="-983.458008" z="46.415829"/>
+				<normal x="-0.706473" y="-0.707740" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.883484" y="-983.459351" z="50.313183"/>
+				<normal x="-0.706473" y="-0.707740" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.850067" y="-983.425964" z="49.355965"/>
+				<normal x="-0.706473" y="-0.707740" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.903717" y="-983.479553" z="48.396881"/>
+				<normal x="-0.706473" y="-0.707740" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.892883" y="-983.468750" z="47.393127"/>
+				<normal x="-0.706473" y="-0.707740" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="292.653900" y="-983.230164" z="50.807819"/>
+				<normal x="-0.706473" y="-0.707740" z="-0.000000"/>
+			</point>
+			<point>
+				<pos x="295.261963" y="-985.833557" z="50.795742"/>
+				<normal x="-0.706473" y="-0.707740" z="-0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="295.419556" y="-985.878662" z="51.844212"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="304.349091" y="-985.878662" z="51.858223"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="263.657227" y="-986.852295" z="51.524738"/>
+				<normal x="-0.939642" y="0.342159" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="295.276672" y="-985.848267" z="51.854935"/>
+				<normal x="-0.706474" y="-0.707740" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="292.649567" y="-983.225891" z="51.845734"/>
+				<normal x="-0.706474" y="-0.707740" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.301849" y="-998.178345" z="66.302841"/>
+				<normal x="0.314110" y="0.949387" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.938751" y="-983.136963" z="51.876076"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="292.511505" y="-983.136963" z="51.889629"/>
+				<normal x="0.000000" y="-1.000000" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.358368" y="-998.197083" z="63.334461"/>
+				<normal x="0.314087" y="0.949394" z="-0.000068"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="287.893982" y="-988.373840" z="38.795197"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="287.893982" y="-999.708252" z="38.736137"/>
+				<normal x="-1.000000" y="0.000000" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="278.314850" y="-1000.829651" z="67.270340"/>
+				<normal x="0.314080" y="0.949397" z="-0.000018"/>
+			</point>
+			<point>
+				<pos x="260.890656" y="-995.065369" z="67.258072"/>
+				<normal x="0.314104" y="0.949388" z="0.000956"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.354706" y="-998.195862" z="64.330818"/>
+				<normal x="0.314110" y="0.949387" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.299438" y="-998.177551" z="65.327538"/>
+				<normal x="0.314110" y="0.949387" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.858154" y="-998.362488" z="55.845127"/>
+				<normal x="0.314079" y="0.949397" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.390564" y="-998.207825" z="56.324028"/>
+				<normal x="0.314079" y="0.949397" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.847656" y="-998.359070" z="56.843288"/>
+				<normal x="0.314079" y="0.949397" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.839813" y="-998.356445" z="57.829960"/>
+				<normal x="0.314079" y="0.949397" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.831696" y="-998.353760" z="58.784782"/>
+				<normal x="0.314079" y="0.949397" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.868652" y="-998.366028" z="59.803177"/>
+				<normal x="0.314087" y="0.949394" z="0.000128"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.864807" y="-998.364807" z="60.804001"/>
+				<normal x="0.314087" y="0.949394" z="-0.000068"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.845856" y="-998.358459" z="61.824989"/>
+				<normal x="0.314087" y="0.949394" z="-0.000068"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.812042" y="-998.347229" z="62.810234"/>
+				<normal x="0.314087" y="0.949394" z="-0.000068"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.822845" y="-998.350769" z="63.802155"/>
+				<normal x="0.314110" y="0.949387" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.778778" y="-998.336182" z="64.852211"/>
+				<normal x="0.314110" y="0.949387" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="270.799347" y="-998.342957" z="65.803345"/>
+				<normal x="0.314110" y="0.949387" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="261.696167" y="-995.331116" z="66.776611"/>
+				<normal x="0.314110" y="0.949387" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="277.788025" y="-1000.655212" z="66.801018"/>
+				<normal x="0.314111" y="0.949386" z="0.000485"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="275.198792" y="-992.426208" z="53.729950"/>
+				<normal x="0.314159" y="0.949370" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="263.577698" y="-987.070679" z="52.529362"/>
+				<normal x="-0.939642" y="0.342159" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="265.631226" y="-981.428772" z="52.550194"/>
+				<normal x="-0.939648" y="0.342143" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="974.970154" y="-1668.296265" z="30.035204"/>
+				<normal x="-0.998953" y="0.044875" z="0.008902"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="974.980286" y="-1668.282227" z="31.028593"/>
+				<normal x="-0.995232" y="0.097096" z="0.009273"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="974.733765" y="-1668.280396" z="32.039959"/>
+				<normal x="-0.988138" y="0.085975" z="-0.127243"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="981.119507" y="-1704.786255" z="35.276253"/>
+				<normal x="-0.997710" y="0.065996" z="0.014776"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="981.144409" y="-1704.903320" z="33.329540"/>
+				<normal x="-0.997499" y="0.070673" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="981.100159" y="-1704.934692" z="34.338146"/>
+				<normal x="-0.994061" y="0.100566" z="-0.041584"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="981.145874" y="-1704.900391" z="32.324280"/>
+				<normal x="-0.767900" y="0.640570" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="981.097717" y="-1704.530762" z="36.184784"/>
+				<normal x="-0.172005" y="0.015049" z="0.984981"/>
+			</point>
+			<point>
+				<pos x="980.888794" y="-1706.723877" z="36.175438"/>
+				<normal x="-0.982048" y="0.085946" z="-0.167916"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="981.261169" y="-1703.967407" z="35.766552"/>
+				<normal x="-0.996206" y="0.087021" z="-0.000000"/>
+			</point>
+			<point>
+				<pos x="981.051758" y="-1706.364746" z="35.774162"/>
+				<normal x="-0.996206" y="0.087021" z="-0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="980.949524" y="-1705.349854" z="34.838722"/>
+				<normal x="-0.996133" y="0.087859" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="989.327515" y="-1715.040527" z="38.762928"/>
+				<normal x="-0.355604" y="-0.934637" z="-0.000158"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="989.310547" y="-1715.034302" z="39.748672"/>
+				<normal x="-0.355604" y="-0.934637" z="-0.000158"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="989.326599" y="-1715.061157" z="40.736443"/>
+				<normal x="-0.339449" y="-0.937498" z="-0.076632"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="989.286743" y="-1715.129883" z="41.753632"/>
+				<normal x="-0.339449" y="-0.937498" z="-0.076632"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="989.790344" y="-1715.132935" z="42.211296"/>
+				<normal x="-0.707358" y="-0.686470" z="0.168534"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="989.787537" y="-1715.116943" z="41.261028"/>
+				<normal x="-0.711349" y="-0.701591" z="-0.041863"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="989.832458" y="-1715.110229" z="40.219894"/>
+				<normal x="-0.271645" y="-0.962397" z="-0.000012"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="989.827087" y="-1715.109131" z="39.237358"/>
+				<normal x="-0.260670" y="-0.965428" z="0.000308"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="988.690125" y="-1714.784180" z="43.028259"/>
+				<normal x="-0.085996" y="-0.996296" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="996.844666" y="-1715.488037" z="43.013462"/>
+				<normal x="-0.085996" y="-0.996296" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="989.405273" y="-1714.746948" z="42.593525"/>
+				<normal x="-0.085511" y="-0.996337" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="988.669556" y="-1714.705688" z="43.931828"/>
+				<normal x="-0.285273" y="-0.958446" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="996.995850" y="-1715.435303" z="43.930737"/>
+				<normal x="-0.720968" y="-0.692969" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1008.332703" y="-1703.176758" z="48.364372"/>
+				<normal x="0.094378" y="0.995536" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1008.328552" y="-1703.176270" z="49.359772"/>
+				<normal x="0.094378" y="0.995536" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1008.324890" y="-1703.176025" z="50.349247"/>
+				<normal x="0.094378" y="0.995536" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1005.414734" y="-1702.886475" z="51.348217"/>
+				<normal x="0.087198" y="0.996191" z="-0.000000"/>
+			</point>
+			<point>
+				<pos x="1011.969788" y="-1703.460327" z="51.318272"/>
+				<normal x="0.087198" y="0.996191" z="-0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1008.803223" y="-1703.283081" z="50.855217"/>
+				<normal x="0.087188" y="0.996192" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1007.829529" y="-1703.197876" z="50.895267"/>
+				<normal x="0.087188" y="0.996192" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1009.381348" y="-1738.567627" z="51.309402"/>
+				<normal x="-0.087151" y="-0.996195" z="-0.000000"/>
+			</point>
+			<point>
+				<pos x="1004.903564" y="-1738.175903" z="51.339912"/>
+				<normal x="-0.087151" y="-0.996195" z="-0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1009.166931" y="-1738.448242" z="50.339851"/>
+				<normal x="-0.087206" y="-0.996190" z="0.000051"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1009.164001" y="-1738.447876" z="48.353428"/>
+				<normal x="-0.087130" y="-0.996197" z="0.000206"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1009.161377" y="-1738.447632" z="49.334980"/>
+				<normal x="-0.087074" y="-0.996202" z="-0.000509"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1009.579041" y="-1738.484375" z="50.877045"/>
+				<normal x="-0.087206" y="-0.996190" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="1008.664246" y="-1738.404297" z="50.877426"/>
+				<normal x="-0.087206" y="-0.996190" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.853577" y="-1705.375977" z="30.861984"/>
+				<normal x="0.996182" y="-0.087298" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.957275" y="-1705.322021" z="31.792032"/>
+				<normal x="0.762037" y="-0.647534" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.960754" y="-1705.310547" z="32.812267"/>
+				<normal x="0.996299" y="-0.085955" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.957397" y="-1705.321899" z="33.789173"/>
+				<normal x="0.762037" y="-0.647534" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.960205" y="-1705.317627" z="34.782017"/>
+				<normal x="0.995442" y="-0.085881" z="-0.041475"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="952.004089" y="-1705.291992" z="35.774723"/>
+				<normal x="0.996760" y="-0.068405" z="-0.042309"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.953796" y="-1705.461060" z="36.767078"/>
+				<normal x="0.995405" y="-0.085878" z="0.042354"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.791138" y="-1707.238647" z="37.716534"/>
+				<normal x="0.996190" y="-0.087174" z="-0.002518"/>
+			</point>
+			<point>
+				<pos x="952.002502" y="-1704.823486" z="37.724209"/>
+				<normal x="0.996190" y="-0.087174" z="-0.002518"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.896179" y="-1704.888550" z="36.369820"/>
+				<normal x="0.996195" y="-0.087153" z="0.000041"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="938.591797" y="-1706.357422" z="41.079365"/>
+				<normal x="-0.087096" y="-0.996200" z="0.000418"/>
+			</point>
+			<point>
+				<pos x="940.883667" y="-1706.557739" z="41.036934"/>
+				<normal x="-0.087088" y="-0.996201" z="-0.000410"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="940.256348" y="-1706.502808" z="38.846302"/>
+				<normal x="-0.087308" y="-0.996181" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="939.747009" y="-1706.458130" z="40.291824"/>
+				<normal x="-0.087308" y="-0.996181" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="940.240479" y="-1706.501465" z="40.797295"/>
+				<normal x="-0.087088" y="-0.996201" z="-0.000410"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="940.269104" y="-1706.503906" z="39.795979"/>
+				<normal x="-0.087308" y="-0.996181" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="939.765320" y="-1706.459717" z="39.344761"/>
+				<normal x="-0.087308" y="-0.996181" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="934.109436" y="-1706.005615" z="41.986423"/>
+				<normal x="-0.087130" y="-0.996196" z="0.001639"/>
+			</point>
+			<point>
+				<pos x="940.880188" y="-1706.597778" z="42.026546"/>
+				<normal x="-0.087130" y="-0.996196" z="0.001639"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="939.243347" y="-1706.414185" z="40.609970"/>
+				<normal x="-0.087088" y="-0.996201" z="-0.000410"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.967285" y="-1694.550293" z="29.770504"/>
+				<normal x="-0.087219" y="-0.996189" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.975952" y="-1694.551025" z="30.835524"/>
+				<normal x="-0.087219" y="-0.996189" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.981079" y="-1694.551514" z="31.861696"/>
+				<normal x="-0.087219" y="-0.996189" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.967407" y="-1694.550293" z="32.889877"/>
+				<normal x="-0.087219" y="-0.996189" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.948608" y="-1694.548706" z="33.860413"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.924561" y="-1694.546509" z="34.891048"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.933960" y="-1694.547363" z="35.855366"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.939087" y="-1694.547852" z="36.885048"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.980896" y="-1694.551514" z="37.809307"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.967651" y="-1694.550293" z="38.864548"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.937073" y="-1694.547607" z="39.830147"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.467041" y="-1694.506470" z="39.335819"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.556763" y="-1694.514404" z="38.319721"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.935120" y="-1694.547485" z="40.827003"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="944.311462" y="-1693.908691" z="42.048374"/>
+				<normal x="-0.062075" y="-0.708776" z="0.702697"/>
+			</point>
+			<point>
+				<pos x="951.828552" y="-1694.578125" z="41.999741"/>
+				<normal x="-0.087235" y="-0.996060" z="-0.015962"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="950.928528" y="-1694.459351" z="40.973705"/>
+				<normal x="-0.087200" y="-0.996191" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="951.464783" y="-1694.506348" z="41.374596"/>
+				<normal x="-0.087274" y="-0.996184" z="-0.000398"/>
+			</point>
+		</handhold>
+	</group>
+	<group name="jewellers_again"/>
+	<group name="test">
+		<handhold>
+			<point>
+				<pos x="-594.217285" y="-291.025391" z="44.333874"/>
+				<normal x="-0.865678" y="-0.500602" z="-0.000061"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-594.536621" y="-290.913055" z="45.829891"/>
+				<normal x="-0.866214" y="-0.499673" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="-592.747437" y="-294.011139" z="45.826637"/>
+				<normal x="-0.865597" y="-0.500741" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-593.448914" y="-292.357300" z="46.308445"/>
+				<normal x="-0.865494" y="-0.500919" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-594.110535" y="-291.210114" z="45.235447"/>
+				<normal x="-0.865678" y="-0.500602" z="-0.000061"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-594.179016" y="-291.091370" z="43.319248"/>
+				<normal x="-0.865678" y="-0.500602" z="-0.000061"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-593.679443" y="-291.957703" z="47.326221"/>
+				<normal x="-0.866182" y="-0.499729" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="-593.180847" y="-292.820435" z="47.310040"/>
+				<normal x="-0.865494" y="-0.500919" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+	</group>
+	<group name="base_jump">
+		<handhold>
+			<point>
+				<pos x="-50.502785" y="-859.949707" z="46.261559"/>
+				<normal x="0.939752" y="-0.341857" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.516880" y="-859.988464" z="47.568439"/>
+				<normal x="0.939752" y="-0.341857" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.530426" y="-860.025696" z="48.827003"/>
+				<normal x="0.939752" y="-0.341857" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.694759" y="-860.477417" z="49.860916"/>
+				<normal x="0.939752" y="-0.341857" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.699276" y="-860.489807" z="51.021400"/>
+				<normal x="0.939752" y="-0.341857" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.288731" y="-860.238770" z="51.572163"/>
+				<normal x="0.939687" y="-0.342036" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.178581" y="-860.273987" z="51.964909"/>
+				<normal x="0.939677" y="-0.342064" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.528423" y="-861.231750" z="52.455849"/>
+				<normal x="0.938189" y="-0.346124" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="-49.386753" y="-858.098755" z="52.429897"/>
+				<normal x="0.939677" y="-0.342064" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.537975" y="-860.046936" z="53.721951"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.540688" y="-860.054382" z="54.980846"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.544544" y="-860.065002" z="56.256432"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.539764" y="-860.051880" z="57.459270"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.546303" y="-860.069824" z="58.565105"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.549877" y="-860.079651" z="59.698463"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.548615" y="-860.076172" z="60.875504"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.513100" y="-859.978638" z="62.108376"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.479378" y="-859.885986" z="63.186085"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.521904" y="-860.002808" z="64.362938"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.501335" y="-859.946289" z="65.604912"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.458790" y="-859.829468" z="66.998283"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.457870" y="-859.826904" z="68.446388"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.459511" y="-859.831421" z="69.773651"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.485596" y="-859.903076" z="71.166214"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.473801" y="-859.870667" z="72.401413"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.454506" y="-859.817688" z="73.744179"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.441887" y="-859.783020" z="75.068947"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.427433" y="-859.743347" z="76.334007"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.461868" y="-859.837891" z="77.742035"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.429981" y="-859.750305" z="79.096008"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.414120" y="-859.706726" z="80.366745"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.371601" y="-859.589966" z="81.720581"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.339191" y="-859.500916" z="83.025696"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.340839" y="-859.505493" z="84.483261"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.331810" y="-859.480652" z="86.028610"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.314579" y="-859.433350" z="87.317810"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.271908" y="-859.316162" z="88.552177"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.348434" y="-859.526367" z="89.883652"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.327244" y="-859.468140" z="91.355263"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.324192" y="-859.459778" z="92.752792"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.343552" y="-859.512939" z="94.296707"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.363316" y="-859.567200" z="95.716248"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.380333" y="-859.613953" z="97.207855"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.399391" y="-859.666321" z="98.590317"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.471813" y="-859.865234" z="99.897980"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.432671" y="-859.757690" z="101.341400"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.387844" y="-859.634583" z="102.918205"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.420055" y="-859.723083" z="104.305000"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.459419" y="-859.831177" z="105.787476"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.413059" y="-859.703857" z="107.284698"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.423962" y="-859.733765" z="108.764832"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.395596" y="-859.655884" z="110.318771"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.391434" y="-859.644470" z="111.697487"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.331188" y="-859.478943" z="113.209518"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.297947" y="-859.387634" z="114.486259"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.268421" y="-859.306580" z="115.845695"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.232845" y="-859.208862" z="117.174126"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.151455" y="-858.985291" z="118.737183"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.150623" y="-858.982971" z="120.020393"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.179989" y="-859.063660" z="121.338379"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.177971" y="-859.058105" z="122.811592"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.188309" y="-859.086487" z="124.237129"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.175697" y="-859.051880" z="125.536896"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.117256" y="-858.891357" z="126.938988"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.145466" y="-858.968811" z="128.445053"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.058437" y="-858.729797" z="129.985336"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.046745" y="-858.697693" z="131.520233"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.040462" y="-858.680420" z="132.725327"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.057629" y="-858.727539" z="134.137405"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.036869" y="-858.670532" z="135.560944"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.031311" y="-858.655273" z="136.832550"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.012878" y="-858.604675" z="138.161133"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.962875" y="-858.467285" z="139.698196"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.952869" y="-858.439819" z="141.044571"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.892738" y="-858.274658" z="142.379898"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.900906" y="-858.297058" z="143.786285"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.871449" y="-858.216187" z="145.309067"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.856735" y="-858.175781" z="146.772751"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.828732" y="-858.098816" z="148.345901"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.773716" y="-857.947693" z="149.814301"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.779854" y="-857.964600" z="151.202179"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.798775" y="-858.016541" z="152.486221"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.836807" y="-858.121033" z="153.890289"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.867611" y="-858.205627" z="155.338654"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.889565" y="-858.265930" z="156.763779"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.860664" y="-858.186523" z="158.174484"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.863132" y="-858.193298" z="159.643158"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.860577" y="-858.186279" z="161.204239"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.859184" y="-858.182495" z="162.732529"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.871346" y="-858.215881" z="164.281219"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.890270" y="-858.267883" z="165.717621"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.919361" y="-858.347778" z="167.297989"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.924110" y="-858.360840" z="168.808075"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.944191" y="-858.415955" z="170.051636"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.934635" y="-858.389709" z="171.615494"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.917519" y="-858.342712" z="173.073181"/>
+				<normal x="0.939664" y="-0.342099" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.919891" y="-858.351013" z="174.533371"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.933212" y="-858.387634" z="175.835190"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.935074" y="-858.392761" z="177.169235"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.934479" y="-858.391113" z="178.377426"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-49.989910" y="-858.543396" z="179.800125"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.046810" y="-858.699707" z="181.202454"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.038631" y="-858.677246" z="182.539017"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.076477" y="-858.781250" z="183.796814"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.114037" y="-858.884399" z="185.016785"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-50.764893" y="-860.672607" z="185.994919"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+			<point>
+				<pos x="-48.697952" y="-854.993896" z="186.001511"/>
+				<normal x="0.939689" y="-0.342030" z="0.000000"/>
+			</point>
+			<type>Type_Ledge</type>
+		</handhold>
+	</group>
+	<group name="Jeweller_to_vent_route1"/>
+	<group name="jeweller_to_vent_route2">
+		<handhold>
+			<point>
+				<pos x="-620.102905" y="-219.955139" z="51.839565"/>
+				<normal x="0.444119" y="-0.895968" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-620.561707" y="-220.182541" z="52.277523"/>
+				<normal x="0.444119" y="-0.895968" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-619.625977" y="-219.718735" z="52.285870"/>
+				<normal x="0.444119" y="-0.895968" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-619.633057" y="-219.721146" z="53.239559"/>
+				<normal x="0.444252" y="-0.895902" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-620.583191" y="-220.192276" z="53.229145"/>
+				<normal x="0.444252" y="-0.895902" z="0.000000"/>
+			</point>
+		</handhold>
+	</group>
+	<group name="jeweller_to_vent_route3">
+		<handhold>
+			<point>
+				<pos x="-622.911438" y="-221.315506" z="54.537670"/>
+				<normal x="-0.432480" y="0.901644" z="0.000000"/>
+			</point>
+		</handhold>
+		<handhold>
+			<point>
+				<pos x="-622.910034" y="-221.314819" z="55.599541"/>
+				<normal x="-0.432480" y="0.901644" z="0.000000"/>
+			</point>
+		</handhold>
+	</group>
+</handholds>
